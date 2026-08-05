@@ -3,14 +3,12 @@ Hallo <3
    
 Im from Saudi so im sorry if my English is bad but I will try ^^
 
-int : anywhere, any fandom (except one- mha..) + c+h freely (swf)
+int : lol, anything is ok idm+ c+h freely 
 
-dni : dont talk abt my opinion please, +18
+dni : dont talk abt my opinions please, proshippers, darkshippers, p3rv3rt, any dark types of jokes ( racism, r@p3, so on )
 
-likes : my irl wife + my online wife (wifes? idk anymore) + my sister (ilhsm, inshallh she'll be safe)
+autistic + ocd (no need for iwc, int freely ok?)
 
-autistic + ocd (no need for iwc, int freely ;p)
-
-sign sp + atabook + whiteboard (check out my cats in sp >:D)
+sign sp + atabook >:D please and thank u!
 
 theres A LOT of things i lowk are not saying rn but we okai!!! 
